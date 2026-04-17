@@ -103,8 +103,11 @@ body.stream {
 
 .device-view {
     z-index: 1;
-    float: right;
-    display: inline-block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
 }
 
 .video-layer {
@@ -126,6 +129,7 @@ body.stream {
 
 
 .control-buttons-list {
+    display: none;
     float: right;
     width: 3.715rem;
     background-color: var(--control-buttons-bg-color);

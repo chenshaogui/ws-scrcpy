@@ -202,6 +202,7 @@ export class StreamClientScrcpy
             this.player.play();
         }
         const { videoSettings, screenInfo } = info;
+//         console.log("虚拟机屏幕信息",screenInfo)
         this.player.setDisplayInfo(info.displayInfo);
         if (typeof this.fitToScreen !== 'boolean') {
             this.fitToScreen = this.player.getFitToScreenStatus();
@@ -381,13 +382,17 @@ export class StreamClientScrcpy
     }
 
     public getMaxSize(): Size | undefined {
-        if (!this.controlButtons) {
-            return;
-        }
         const body = document.body;
-        const width = (body.clientWidth - this.controlButtons.clientWidth) & ~15;
-        const height = body.clientHeight & ~15;
+        const width = body.clientWidth;
+        const height = body.clientHeight;
         return new Size(width, height);
+//         if (!this.controlButtons) {
+//             return;
+//         }
+//         const body = document.body;
+//         const width = (body.clientWidth - this.controlButtons.clientWidth) & ~15;
+//         const height = body.clientHeight & ~15;
+//         return new Size(width, height);
     }
 
     private setTouchListeners(player: BasePlayer): void {

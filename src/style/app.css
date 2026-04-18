@@ -1,6 +1,6 @@
 :root {
     --main-bg-color: hsl(0, 0%, 100%);
-    --stream-bg-color: hsl(0, 0%, 85%);
+    --stream-bg-color: hsl(0, 0%, 0%);
     --shell-bg-color: hsl(0, 0%, 0%);
     --text-shadow-color: hsl(218, 67%, 95%);
     --header-bg-color: hsl(0, 0%, 95%);

@@ -385,7 +385,9 @@ export class StreamClientScrcpy
         const body = document.body;
         const width = body.clientWidth;
         const height = body.clientHeight;
-        return new Size(width, height);
+        let needW = Math.ceil(width / 16) * 16;
+        let needH = Math.ceil(height / 16) * 16;
+        return new Size(needW, needH);
 //         if (!this.controlButtons) {
 //             return;
 //         }
